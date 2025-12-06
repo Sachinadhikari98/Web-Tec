@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML & CSS Tasks</title>
+    <style>
+
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f3f3f3;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+      
+        .box-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+        }
+
+        .red { background: red; }
+        .blue { background: blue; }
+        .green { background: green; }
+
+        
+        nav {
+            background: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .login-form {
+            width: 300px;
+            margin: auto;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        .login-form button {
+            width: 100%;
+            padding: 10px;
+            background: blue;
+            color: white;
+            border: none;
+        }
+
+       
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: lightgray;
+        }
+
+        .selector {
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+
+<section>
+    <h2>Task 1: Colored Boxes</h2>
+    <div class="box-container">
+        <div class="box red"></div>
+        <div class="box blue"></div>
+        <div class="box green"></div>
+    </div>
+</section>
+
+<section>
+    <h2>Task 2: Navigation Bar</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</section>
+
+<section>
+    <h2>Task 3: Login Form</h2>
+    <div class="login-form">
+        <form>
+            <input type="text" placeholder="Enter Username">
+            <input type="password" placeholder="Enter Password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</section>
+
+<section>
+    <h2>Task 4: Table</h2>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Ram</td>
+            <td>12</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Shyam</td>
+            <td>12</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>Sita</td>
+            <td>12</td>
+            <td>90</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Task 5: Checkbox & Dropdown</h2>
+    <div class="selector">
+        <h3>Select Your Skills</h3>
+
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+
+        <br><br>
+
+        <h3>Select Your Country</h3>
+        <select>
+            <option>Nepal</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>Australia</option>
+        </select>
+    </div>
+</section>
+
+</body>
+</html>
